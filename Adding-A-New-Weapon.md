@@ -3,9 +3,9 @@ This page is still under construction!
 ## Importing Sprites
 1. Drop the sprite sheet into `Assets > Models`
 2. Check the settings in the `Inspector` (click on the sprite sheet file)
-  a. Set `Sprite Mode` to `Multiple` if more than one sprite
-  b. Set `Pixels Per Unit` to scale the weapon in game
-  c. Change `Filter Mode` to `Point (no filter)`
+  1. Set `Sprite Mode` to `Multiple` if more than one sprite
+  2. Set `Pixels Per Unit` to scale the weapon in game
+  3. Change `Filter Mode` to `Point (no filter)`
 3. Open `Sprite Editor` (button in the `Inspector` when looking at our sprite sheet)
   a. `Slice`
   b. Set pivots
